@@ -48,6 +48,8 @@
 <p align="center"><a href="https://github.com/Ajay-kumar78">View GitHub activity</a></p>
 <!-- /analytics -->
 <!-- contributions -->
+![Contribution snake](assets/snake.svg)
+<!-- /contributions -->
 ## Connect
 
 <p align="center"><a href="https://devajay.vercel.app/"><img src="assets/portfolio.png" alt="Portfolio"></a> &nbsp; <a href="https://github.com/Ajay-kumar78"><img src="assets/github.png" alt="GitHub"></a> &nbsp; <a href="https://www.linkedin.com/in/ajay-kumar-896227395/"><img src="assets/linkedin.png" alt="LinkedIn"></a> &nbsp; <a href="https://www.instagram.com/lurevo.tech/"><img src="assets/instagram.png" alt="Instagram"></a></p>
