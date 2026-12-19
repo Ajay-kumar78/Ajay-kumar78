@@ -1,0 +1,4 @@
+1. Sign in to Ajay-kumar78. Create a public repository named Ajay-kumar78 with Add README enabled, or open that repository if it exists. Save a copy of any existing README first.
+2. Extract the ZIP. Upload README.md, profile.py and the entire assets folder to the repository root. Commit to the default branch. Check the profile at https://github.com/Ajay-kumar78
+3. Optional snake animation: create .github/workflows/snake.yml using Add file > Create new file, paste the included YAML and commit. It runs a third-party action with write access to refresh the animation. Check Actions > Contribution snake. The README already contains the stats and buttons without this workflow.
+Stats and streak are provided by external services and can be delayed or unavailable. Tech icons from skillicons.dev.

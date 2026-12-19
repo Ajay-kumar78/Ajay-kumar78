@@ -1,0 +1,33 @@
+name: Contribution snake
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "25 2 * * *"
+  push:
+    paths:
+      - ".github/workflows/snake.yml"
+permissions:
+  contents: write
+jobs:
+  animate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: Platane/snk/svg-only@v3
+        continue-on-error: true
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake.svg?color_snake=#00b7ed&color_dots=#172339,#214486,#276ad2,#379fff,#6ceafa
+      - name: Update the animation
+        run: |
+          python3 profile.py "$GITHUB_REPOSITORY_OWNER"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if test -s assets/snake.svg; then git add assets/snake.svg; fi
+          git diff --cached --quiet || git commit -m "Refresh contribution animation"
+          git push
